@@ -14,7 +14,7 @@
 - CI status and recent runs: check the badge in README and Actions.
 - Before publishing: flake8, compileall, ruff, mypy – required.
 
-## Wlan - RS232 — freezing with too many requests
+## RS232 — freezing with too many requests
 - Symptoms: device stops responding, buffer fills up, connection requires restart.
 - Cause: too frequent requests (tight loop, no rate limits) overload the serial interface.
 - Recommendations:
